@@ -41,7 +41,7 @@ This project uses the [ECG Heartbeat Categorization Dataset](https://www.kaggle.
 - [x] Project setup (repository, virtual environment, dependencies)
 - [x] Load the data and check the class distribution
 - [x] Explore the data: compare heartbeat shapes across classes
-- [ ] Baseline model: logistic regression
+- [x] Baseline model: logistic regression
 - [ ] Better models: decision tree and random forest
 - [ ] Handle class imbalance and compare models with the right metrics
 - [ ] Engineer signal features (peak height, interval between peaks) using electronics background
